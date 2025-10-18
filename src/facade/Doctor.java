@@ -1,8 +1,10 @@
 package facade;
 
-public class Doctor implements IService {
-    @Override
-    public void doService() {
-        System.out.println("The doctor threats the patient and prescribes medications.");
+public class Doctor extends ServiceConstructors {
+
+    public Doctor(){
+        this.serviceName = "Doctor";
+        this.message = "The doctor threats the patient and prescribes medication.";
     }
+
 }

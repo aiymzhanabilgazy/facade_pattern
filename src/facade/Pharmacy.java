@@ -1,8 +1,13 @@
 package facade;
 
-public class Pharmacy implements IService {
+public class Pharmacy extends ServiceConstructors{
+
+    public Pharmacy() {
+        this.serviceName = "Pharmacy";
+        this.message = "Pharmacy provides prescribed medicines to the patient.";
+    }
     @Override
     public void doService() {
-        System.out.println("Pharmacy provides prescribed medicines to the patient.");
+        super.doService();
     }
 }
